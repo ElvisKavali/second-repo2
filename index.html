@@ -2,38 +2,49 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My project </title>
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Student log in form</title>
     <link rel="stylesheet" href="style.css">
+     
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Student Laptop Log</h1>
+
+    <div class="animated-text">
+        Please sign in (morning) and sign out (evening)
+    </div>
+
+    <label>Student ID Number</label>
+    <input type="text" id="studentId" placeholder="Enter ID number">
+
+    <label>Mobile Phone Number</label>
+    <input type="text" id="phone" placeholder="Enter phone number">
+
+    <label>Select Laptop Assigned</label>
+    <select id="laptop">
+        <option value="">-- Select Laptop --</option>
+        <option>HP Victus + Mouse + Charger</option>
+        <option>Dell + Charger + Mouse</option>
+    </select>
+
+    <div class="checkbox-group">
+        <label><input type="checkbox" id="received"> I have received the laptop</label>
+        <label><input type="checkbox" id="returned"> I am returning the laptop</label>
+    </div>
+
+    <div class="buttons">
+        <button class="btn-in" onclick="signIn()">Sign In</button>
+        <button class="btn-out" onclick="signOut()">Sign Out</button>
+    </div>
+
+    <div class="log" id="log"></div>
+</div>
+<script src="styles.js"></script>
 </head>
 <body>
     
-<h1>This is a h1 element</h1>
-<h2>This is a h2 tag</h2>
-<h3>This is a h3 tag</h3>
-<h4>This is a h4 element</h4>
-<h5>This is a h5 element</h5>
- <h6>This is a h6 element</h6>   
-<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, <br> dicta autem dolor harum ratione porro accusamus earum quis qui amet fuga. <br> Neque odit recusandae necessitatibus assumenda vitae quasi laborum eligendi.</p>
-    <form>
-        <button type="log in">log in </button>
-        <label for="First name">First name</label>
-        <input type="text">
-    </form>
-    <br>
-    <table>
-        <tr>
-        <th>company </th>
-        <th>contact</th>
-        <th>country</th>
-        </tr>
-        <td>Julmass</td>
-        <td>jss ing</td>
-        <td>mexico</td>
-
-    </table>
-    
-     
- </div>
 </body>
 </html>

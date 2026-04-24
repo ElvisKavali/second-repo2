@@ -1,2 +1,106 @@
+ body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: #fff;
+    }
 
+    .container {
+        max-width: 500px;
+        margin: 40px auto;
+        background: #ffffff;
+        color: #333;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    
+    .animated-text {
+        text-align: center;
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: #2a5298;
+        animation: fadeSlide 3s infinite;
+    }
+
+    @keyframes fadeSlide {
+        0% {opacity: 0; transform: translateY(-10px);}
+        50% {opacity: 1; transform: translateY(0);}
+        100% {opacity: 0; transform: translateY(10px);}
+    }
+
+    label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    .checkbox-group {
+        margin-top: 10px;
+    }
+
+    button {
+        width: 48%;
+        padding: 12px;
+        margin-top: 15px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .btn-in {
+        background: #28a745;
+        color: white;
+    }
+
+    .btn-out {
+        background: #dc3545;
+        color: white;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .log {
+        margin-top: 20px;
+        font-size: 14px;
+        background: #f1f1f1;
+        padding: 10px;
+        border-radius: 8px;
+        max-height: 150px;
+        overflow-y: auto;
+    }
+
+    @media(max-width: 600px) {
+        .container {
+            margin: 10px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .buttons {
+            flex-direction: column;
+        }
+    }
         
